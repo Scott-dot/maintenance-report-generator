@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maintenance Intelligence Report</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #f4f4f4;
+      color: #1a1a1a;
+    }
+
+    .page {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 0 24px;
+    }
+
+    /* Header */
+    .header {
+      background: #1a1a2e;
+      color: white;
+      padding: 48px;
+      border-radius: 8px;
+      margin-bottom: 32px;
+    }
+    .header .label {
+      font-size: 11px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: #e63946;
+      margin-bottom: 12px;
+    }
+    .header h1 {
+      font-size: 36px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    .header .subtitle {
+      color: #aaa;
+      font-size: 14px;
+    }
+    .header .draft-banner {
+      margin-top: 20px;
+      background: #e63946;
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 4px;
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    /* Stat cards */
+    .stat-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-bottom: 32px;
+    }
+    .stat-card {
+      background: white;
+      border-radius: 8px;
+      padding: 28px;
+      text-align: center;
+      border-top: 4px solid #e63946;
+    }
+    .stat-card .value {
+      font-size: 32px;
+      font-weight: 700;
+      color: #e63946;
+    }
+    .stat-card .label {
+      font-size: 12px;
+      color: #888;
+      margin-top: 6px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    /* Sections */
+    .section {
+      background: white;
+      border-radius: 8px;
+      padding: 36px;
+      margin-bottom: 24px;
+    }
+    .section-label {
+      font-size: 10px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: #e63946;
+      margin-bottom: 8px;
+    }
+    .section h2 {
+      font-size: 24px;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+    .section p {
+      color: #444;
+      line-height: 1.7;
+      font-size: 15px;
+    }
+
+    /* Category cards */
+    .category-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 16px;
+      margin: 24px 0;
+    }
+    .category-card {
+      background: #1a1a2e;
+      color: white;
+      border-radius: 8px;
+      padding: 20px;
+    }
+    .category-card .cat-name {
+      font-size: 12px;
+      color: #aaa;
+      margin-bottom: 8px;
+    }
+    .category-card .cat-cost {
+      font-size: 20px;
+      font-weight: 700;
+      color: #e63946;
+    }
+    .category-card .cat-count {
+      font-size: 12px;
+      color: #888;
+      margin-top: 4px;
+    }
+    .category-card .cat-bar-bg {
+      background: #333;
+      border-radius: 4px;
+      height: 4px;
+      margin-top: 12px;
+    }
+    .category-card .cat-bar {
+      background: #e63946;
+      border-radius: 4px;
+      height: 4px;
+    }
+
+    /* Insight blocks */
+    .insight-block {
+      border-left: 4px solid #e63946;
+      padding: 20px 24px;
+      margin: 20px 0;
+      background: #f9f9f9;
+      border-radius: 0 8px 8px 0;
+    }
+    .insight-block .insight-category {
+      font-size: 10px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #e63946;
+      margin-bottom: 8px;
+    }
+    .insight-block p {
+      color: #333;
+      line-height: 1.7;
+      font-size: 14px;
+    }
+
+    /* Period comparison */
+    .comparison-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+      margin-top: 20px;
+    }
+    .comparison-card {
+      background: #f9f9f9;
+      border-radius: 8px;
+      padding: 20px;
+    }
+    .comparison-card .comp-name {
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+    .comparison-card .comp-pct {
+      font-size: 28px;
+      font-weight: 700;
+    }
+    .comp-pct.positive { color: #e63946; }
+    .comp-pct.negative { color: #2a9d8f; }
+    .comparison-card .comp-detail {
+      font-size: 11px;
+      color: #888;
+      margin-top: 4px;
+    }
+
+    /* Remarks */
+    .remark-block {
+      background: #f0f0f0;
+      border-radius: 6px;
+      padding: 14px 18px;
+      margin: 8px 0;
+      font-size: 13px;
+      color: #444;
+      font-style: italic;
+      border-left: 3px solid #ccc;
+    }
+
+    /* Recommendations */
+    .rec-block {
+      background: #1a1a2e;
+      color: white;
+      border-radius: 8px;
+      padding: 28px;
+    }
+    .rec-block p {
+      color: #ddd;
+      line-height: 1.8;
+      font-size: 15px;
+    }
+
+    /* Footer */
+    .footer {
+      text-align: center;
+      color: #aaa;
+      font-size: 12px;
+      padding: 32px 0;
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <!-- Header -->
+  <div class="header">
+    <div class="label">Maintenance Intelligence</div>
+    <h1>Work Order Analysis</h1>
+    <div class="subtitle">
+      {{ meta.date_range_start }} – {{ meta.date_range_end }} &nbsp;·&nbsp;
+      {{ meta.total_records }} work orders &nbsp;·&nbsp;
+      Distribution Centres A & B
+    </div>
+    <div class="draft-banner">Draft Preview Only</div>
+  </div>
+
+  <!-- Stat cards -->
+  <div class="stat-grid">
+    <div class="stat-card">
+      <div class="value">{{ meta.total_records }}</div>
+      <div class="label">Work Orders Analysed</div>
+    </div>
+    <div class="stat-card">
+      <div class="value">${{ "{:,.0f}".format(meta.total_cost) }}</div>
+      <div class="label">Total Spend</div>
+    </div>
+    <div class="stat-card">
+      <div class="value">18 mo</div>
+      <div class="label">Period Covered</div>
+    </div>
+  </div>
+
+  <!-- Executive Summary -->
+  <div class="section">
+    <div class="section-label">01 — Executive Summary</div>
+    <h2>Overview</h2>
+    <p>{{ narratives.executive_summary }}</p>
+  </div>
+
+  <!-- Category Breakdown -->
+  <div class="section">
+    <div class="section-label">02 — Failure Categories</div>
+    <h2>Spend by Category</h2>
+    <div class="category-grid">
+      {% for cat, data in by_category.items() %}
+      <div class="category-card">
+        <div class="cat-name">{{ cat }}</div>
+        <div class="cat-cost">${{ "{:,.0f}".format(data.total_cost) }}</div>
+        <div class="cat-count">{{ data.count }} work orders</div>
+        <div class="cat-bar-bg">
+          <div class="cat-bar" style="width: {{ category_pcts[cat] }}%"></div>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+
+  <!-- Category Insights -->
+  <div class="section">
+    <div class="section-label">03 — Category Insights</div>
+    <h2>What the Data Shows</h2>
+    {% for cat, narrative in narratives.category_insights.items() %}
+    <div class="insight-block">
+      <div class="insight-category">{{ cat }}</div>
+      <p>{{ narrative }}</p>
+      {% if example_remarks[cat] is defined %}
+        {% for remark in example_remarks[cat] %}
+        <div class="remark-block">"{{ remark }}"</div>
+        {% endfor %}
+      {% endif %}
+    </div>
+    {% endfor %}
+  </div>
+
+  <!-- Period Comparison -->
+  <div class="section">
+    <div class="section-label">04 — Period Comparison</div>
+    <h2>Recent vs Prior {{ meta.recent_months }} Months</h2>
+    <div class="comparison-grid">
+      {% for cat, comp in period_comparison.items() %}
+      <div class="comparison-card">
+        <div class="comp-name">{{ cat }}</div>
+        <div class="comp-pct {{ 'positive' if comp.pct_change > 0 else 'negative' }}">
+          {{ "+" if comp.pct_change > 0 else "" }}{{ comp.pct_change }}%
+        </div>
+        <div class="comp-detail">
+          Recent: ${{ "{:,.0f}".format(comp.recent_cost) }}<br>
+          Prior: ${{ "{:,.0f}".format(comp.prior_cost) }}
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+
+  <!-- Recommendations -->
+  <div class="section">
+    <div class="section-label">05 — Recommendations</div>
+    <h2>Suggested Actions</h2>
+    <div class="rec-block">
+      <p>{{ narratives.recommendations }}</p>
+    </div>
+  </div>
+
+  <div class="footer">
+    Generated by Maintenance Report Generator &nbsp;·&nbsp;
+    {{ meta.date_range_start }} – {{ meta.date_range_end }}
+  </div>
+
+</div>
+</body>
+</html>

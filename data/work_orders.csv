@@ -1,0 +1,501 @@
+work_order_id,date,site,equipment_type,failure_category,technician_remark,cost,resolution_time_hrs
+WO-00001,2026-03-03,Distribution Centre B,Loading Dock Door,Maintenance Failure,"Preventive maintenance overdue, resulted in gear failure.",3646.29,7.8
+WO-00002,2025-03-09,Distribution Centre A,ASRS Crane,Supplier-Caused Failure,"Supplier part did not meet spec, caused premature failure.",7666.51,9.8
+WO-00003,2025-03-09,Distribution Centre A,Pallet Wrapper,Supplier-Caused Failure,"Supplied component failed within warranty period, no serial captured.",7571.01,18.7
+WO-00004,2025-03-30,Distribution Centre B,Refrigeration Unit,Operational Damage,"Load dropped onto roller conveyor, multiple rollers cracked.",5204.12,12.2
+WO-00005,2025-07-26,Distribution Centre B,Refrigeration Unit,Normal Wear,"Brake pads worn to minimum thickness, replaced.",578.63,2.8
+WO-00006,2025-12-28,Distribution Centre A,Refrigeration Unit,Maintenance Failure,"Oil level not checked, pump ran dry and failed.",1197.16,2.9
+WO-00007,2025-03-12,Distribution Centre B,Conveyor Belt,Operational Damage,Operator error caused sortation arm to strike product.,1957.62,14.5
+WO-00008,2025-04-24,Distribution Centre A,Forklift,Design & Installation,"Poor weld quality on installation, joint failed under vibration.",9370.81,28.3
+WO-00009,2025-03-09,Distribution Centre B,Forklift,Supplier-Caused Failure,"Replacement motor seized after 3 weeks, same part number.",4602.52,12.4
+WO-00010,2025-01-28,Distribution Centre A,Pallet Wrapper,Normal Wear,"Drive chain showing significant wear, lubricated and replaced.",380.07,5.7
+WO-00011,2026-01-19,Distribution Centre A,Conveyor Belt,Design & Installation,"Drain not installed to spec, water pooled in motor housing.",5496.57,30.7
+WO-00012,2025-05-11,Distribution Centre B,Refrigeration Unit,Design & Installation,"Undersized motor for application, ran hot and failed.",4413.44,18.7
+WO-00013,2025-10-11,Distribution Centre A,Loading Dock Door,Supplier-Caused Failure,"Replacement motor seized after 3 weeks, same part number.",3074.22,8.8
+WO-00014,2025-03-17,Distribution Centre A,Forklift,Normal Wear,"Brake pads worn to minimum thickness, replaced.",658.96,2.5
+WO-00015,2025-02-24,Distribution Centre B,ASRS Crane,Normal Wear,"Roller bearing worn beyond tolerance, replaced unit.",1468.6,3.7
+WO-00016,2025-11-25,Distribution Centre A,Forklift,Normal Wear,"Drive chain showing significant wear, lubricated and replaced.",1046.49,1.9
+WO-00017,2025-10-13,Distribution Centre B,Forklift,Normal Wear,"Drive chain showing significant wear, lubricated and replaced.",736.95,2.6
+WO-00018,2025-03-16,Distribution Centre A,ASRS Crane,Maintenance Failure,"Loose bolt not caught during inspection, caused misalignment.",3759.5,7.4
+WO-00019,2025-07-24,Distribution Centre A,Loading Dock Door,Maintenance Failure,"Loose bolt not caught during inspection, caused misalignment.",2809.86,3.7
+WO-00020,2026-03-08,Distribution Centre A,Sortation System,Maintenance Failure,"Loose bolt not caught during inspection, caused misalignment.",775.2,11.8
+WO-00021,2025-10-03,Distribution Centre B,Conveyor Belt,Design & Installation,"Incorrect bracket installed during commissioning, cracked under load.",7800.52,11.3
+WO-00022,2025-01-26,Distribution Centre A,Refrigeration Unit,Operational Damage,"Load dropped onto roller conveyor, multiple rollers cracked.",2350.04,4.6
+WO-00023,2024-12-26,Distribution Centre B,Forklift,Maintenance Failure,"Preventive maintenance overdue, resulted in gear failure.",803.22,5.5
+WO-00024,2025-10-11,Distribution Centre B,Pallet Wrapper,Supplier-Caused Failure,"Replacement motor seized after 3 weeks, same part number.",6874.34,9.2
+WO-00025,2026-02-08,Distribution Centre A,Forklift,Design & Installation,"Incorrect bracket installed during commissioning, cracked under load.",3326.34,23.2
+WO-00026,2025-03-09,Distribution Centre B,Sortation System,Supplier-Caused Failure,"Supplied component failed within warranty period, no serial captured.",1081.27,7.4
+WO-00027,2025-03-31,Distribution Centre A,Conveyor Belt,Design & Installation,"Drain not installed to spec, water pooled in motor housing.",8154.06,19.0
+WO-00028,2025-12-19,Distribution Centre A,Forklift,Normal Wear,"Roller bearing worn beyond tolerance, replaced unit.",1149.75,1.5
+WO-00029,2025-10-16,Distribution Centre A,Refrigeration Unit,Operational Damage,"Incorrect product loaded into ASRS, collision with crane.",1679.2,13.5
+WO-00030,2025-12-14,Distribution Centre A,Pallet Wrapper,Normal Wear,"Brake pads worn to minimum thickness, replaced.",431.33,2.6
+WO-00031,2025-04-21,Distribution Centre B,Sortation System,Maintenance Failure,"Preventive maintenance overdue, resulted in gear failure.",2251.41,11.5
+WO-00032,2025-10-11,Distribution Centre B,Sortation System,Supplier-Caused Failure,"Replacement motor seized after 3 weeks, same part number.",4282.88,10.7
+WO-00033,2026-01-18,Distribution Centre A,Pallet Wrapper,Normal Wear,"Drive chain showing significant wear, lubricated and replaced.",919.86,2.1
+WO-00034,2026-02-27,Distribution Centre B,Conveyor Belt,Normal Wear,"Roller bearing worn beyond tolerance, replaced unit.",814.09,3.5
+WO-00035,2025-03-09,Distribution Centre B,Refrigeration Unit,Supplier-Caused Failure,"Replacement motor seized after 3 weeks, same part number.",6021.95,17.1
+WO-00036,2025-03-09,Distribution Centre A,Loading Dock Door,Supplier-Caused Failure,"Motor shaft damaged, not letting trays convey. Motor replaced.",2609.27,4.2
+WO-00037,2025-10-11,Distribution Centre B,ASRS Crane,Supplier-Caused Failure,"Replacement motor seized after 3 weeks, same part number.",6769.62,6.9
+WO-00038,2025-06-10,Distribution Centre B,Refrigeration Unit,Design & Installation,"Drain not installed to spec, water pooled in motor housing.",4930.65,25.3
+WO-00039,2025-11-04,Distribution Centre B,Loading Dock Door,Design & Installation,"Incorrect bracket installed during commissioning, cracked under load.",4576.84,19.2
+WO-00040,2025-10-11,Distribution Centre B,Forklift,Supplier-Caused Failure,"Motor shaft damaged, not letting trays convey. Motor replaced.",4645.01,6.4
+WO-00041,2025-02-19,Distribution Centre B,Loading Dock Door,Normal Wear,"Drive chain showing significant wear, lubricated and replaced.",1298.16,1.6
+WO-00042,2024-12-01,Distribution Centre B,Forklift,Maintenance Failure,"Loose bolt not caught during inspection, caused misalignment.",2227.48,7.5
+WO-00043,2025-10-11,Distribution Centre B,Refrigeration Unit,Supplier-Caused Failure,"Supplier part did not meet spec, caused premature failure.",5869.78,4.4
+WO-00044,2025-03-09,Distribution Centre B,Conveyor Belt,Supplier-Caused Failure,"Supplier part did not meet spec, caused premature failure.",7315.61,21.4
+WO-00045,2025-04-04,Distribution Centre A,Refrigeration Unit,Design & Installation,"Poor weld quality on installation, joint failed under vibration.",8507.32,20.4
+WO-00046,2025-09-03,Distribution Centre A,Sortation System,Design & Installation,"Incorrect bracket installed during commissioning, cracked under load.",4460.87,8.9
+WO-00047,2025-09-05,Distribution Centre A,Loading Dock Door,Normal Wear,"Belt tension lost due to stretch over time, adjusted and replaced.",390.16,4.4
+WO-00048,2025-06-18,Distribution Centre A,Sortation System,Design & Installation,"Poor weld quality on installation, joint failed under vibration.",5744.93,15.5
+WO-00049,2024-12-09,Distribution Centre A,ASRS Crane,Normal Wear,"Brake pads worn to minimum thickness, replaced.",613.86,2.0
+WO-00050,2025-10-11,Distribution Centre B,Forklift,Supplier-Caused Failure,"Replacement motor seized after 3 weeks, same part number.",5210.76,21.9
+WO-00051,2025-01-19,Distribution Centre B,Pallet Wrapper,Normal Wear,"Conveyor belt worn through, replaced as scheduled.",1096.04,1.2
+WO-00052,2025-10-11,Distribution Centre A,Pallet Wrapper,Supplier-Caused Failure,"Replacement motor seized after 3 weeks, same part number.",6750.55,9.3
+WO-00053,2025-08-15,Distribution Centre A,Sortation System,Design & Installation,"Poor weld quality on installation, joint failed under vibration.",1986.31,7.0
+WO-00054,2026-01-21,Distribution Centre A,Conveyor Belt,Normal Wear,"Roller bearing worn beyond tolerance, replaced unit.",973.65,2.6
+WO-00055,2025-01-24,Distribution Centre B,Refrigeration Unit,Operational Damage,Overloaded pallet caused conveyor jam and belt damage.,4870.69,8.8
+WO-00056,2025-10-22,Distribution Centre A,Forklift,Operational Damage,Operator error caused sortation arm to strike product.,2388.37,6.7
+WO-00057,2024-12-23,Distribution Centre A,ASRS Crane,Normal Wear,"Belt tension lost due to stretch over time, adjusted and replaced.",403.36,5.2
+WO-00058,2026-03-08,Distribution Centre A,ASRS Crane,Design & Installation,"Drain not installed to spec, water pooled in motor housing.",3729.39,22.8
+WO-00059,2024-12-01,Distribution Centre B,Loading Dock Door,Design & Installation,"Cable routing caused chafing against frame, short circuit.",1768.07,21.7
+WO-00060,2024-12-05,Distribution Centre A,Pallet Wrapper,Operational Damage,"Forklift collision with dock door, frame bent.",3963.21,12.7
+WO-00061,2025-07-22,Distribution Centre B,Forklift,Normal Wear,"Belt tension lost due to stretch over time, adjusted and replaced.",854.17,2.0
+WO-00062,2025-03-28,Distribution Centre A,Forklift,Design & Installation,"Incorrect bracket installed during commissioning, cracked under load.",5241.87,27.0
+WO-00063,2025-05-04,Distribution Centre A,Forklift,Maintenance Failure,"Lubrication missed on last PM cycle, bearing seized.",2130.87,10.1
+WO-00064,2025-07-09,Distribution Centre A,Forklift,Maintenance Failure,"Filter not replaced on schedule, motor overheated.",2490.33,10.9
+WO-00065,2024-11-01,Distribution Centre A,Pallet Wrapper,Design & Installation,"Cable routing caused chafing against frame, short circuit.",5899.41,7.5
+WO-00066,2024-11-20,Distribution Centre B,Loading Dock Door,Design & Installation,"Undersized motor for application, ran hot and failed.",6399.58,16.3
+WO-00067,2025-09-22,Distribution Centre B,Refrigeration Unit,Operational Damage,Overloaded pallet caused conveyor jam and belt damage.,1110.88,15.9
+WO-00068,2025-03-09,Distribution Centre A,Sortation System,Supplier-Caused Failure,"Supplier part did not meet spec, caused premature failure.",5769.09,15.8
+WO-00069,2025-01-20,Distribution Centre B,ASRS Crane,Maintenance Failure,"Lubrication missed on last PM cycle, bearing seized.",2945.93,11.2
+WO-00070,2025-06-09,Distribution Centre B,Pallet Wrapper,Maintenance Failure,"Preventive maintenance overdue, resulted in gear failure.",3678.7,10.4
+WO-00071,2025-05-10,Distribution Centre A,Pallet Wrapper,Normal Wear,"Drive chain showing significant wear, lubricated and replaced.",739.89,4.0
+WO-00072,2025-03-09,Distribution Centre A,Conveyor Belt,Supplier-Caused Failure,"Replacement motor seized after 3 weeks, same part number.",1401.9,17.7
+WO-00073,2025-03-09,Distribution Centre B,Forklift,Supplier-Caused Failure,"Replacement motor seized after 3 weeks, same part number.",3374.67,11.0
+WO-00074,2025-10-11,Distribution Centre A,Forklift,Supplier-Caused Failure,"Supplied component failed within warranty period, no serial captured.",6169.75,9.4
+WO-00075,2025-01-05,Distribution Centre A,ASRS Crane,Normal Wear,"Brake pads worn to minimum thickness, replaced.",1487.2,1.5
+WO-00076,2026-01-04,Distribution Centre A,Pallet Wrapper,Design & Installation,"Cable routing caused chafing against frame, short circuit.",2407.89,23.8
+WO-00077,2025-01-17,Distribution Centre A,Forklift,Design & Installation,"Incorrect bracket installed during commissioning, cracked under load.",8693.79,26.3
+WO-00078,2026-02-18,Distribution Centre A,Loading Dock Door,Operational Damage,"Incorrect product loaded into ASRS, collision with crane.",2404.65,14.1
+WO-00079,2024-10-07,Distribution Centre B,ASRS Crane,Maintenance Failure,"Lubrication missed on last PM cycle, bearing seized.",959.41,6.0
+WO-00080,2025-03-09,Distribution Centre A,Loading Dock Door,Supplier-Caused Failure,"Replacement motor seized after 3 weeks, same part number.",7068.48,7.8
+WO-00081,2025-06-09,Distribution Centre A,Pallet Wrapper,Operational Damage,Operator error caused sortation arm to strike product.,1331.28,14.5
+WO-00082,2025-12-13,Distribution Centre A,Refrigeration Unit,Normal Wear,"Brake pads worn to minimum thickness, replaced.",592.34,1.4
+WO-00083,2025-12-31,Distribution Centre A,Forklift,Operational Damage,Operator error caused sortation arm to strike product.,4769.53,5.1
+WO-00084,2025-05-31,Distribution Centre B,ASRS Crane,Normal Wear,"Conveyor belt worn through, replaced as scheduled.",566.18,2.2
+WO-00085,2025-09-27,Distribution Centre A,Conveyor Belt,Maintenance Failure,"Loose bolt not caught during inspection, caused misalignment.",1406.44,9.0
+WO-00086,2025-05-19,Distribution Centre A,Refrigeration Unit,Maintenance Failure,"Filter not replaced on schedule, motor overheated.",1726.98,4.4
+WO-00087,2025-04-13,Distribution Centre B,Pallet Wrapper,Operational Damage,"Incorrect product loaded into ASRS, collision with crane.",2532.36,8.2
+WO-00088,2025-10-05,Distribution Centre A,Conveyor Belt,Operational Damage,"Incorrect product loaded into ASRS, collision with crane.",4915.12,8.7
+WO-00089,2025-12-21,Distribution Centre A,Sortation System,Normal Wear,"Belt tension lost due to stretch over time, adjusted and replaced.",1252.95,2.1
+WO-00090,2025-10-11,Distribution Centre B,Refrigeration Unit,Supplier-Caused Failure,"Replacement motor seized after 3 weeks, same part number.",4457.82,8.0
+WO-00091,2025-07-12,Distribution Centre B,Conveyor Belt,Design & Installation,"Undersized motor for application, ran hot and failed.",3418.44,7.0
+WO-00092,2026-01-24,Distribution Centre A,Forklift,Design & Installation,"Poor weld quality on installation, joint failed under vibration.",9249.61,26.8
+WO-00093,2026-03-03,Distribution Centre A,Sortation System,Design & Installation,"Drain not installed to spec, water pooled in motor housing.",7633.08,22.7
+WO-00094,2025-01-25,Distribution Centre B,Refrigeration Unit,Maintenance Failure,"Loose bolt not caught during inspection, caused misalignment.",680.95,11.6
+WO-00095,2025-05-21,Distribution Centre A,ASRS Crane,Maintenance Failure,"Preventive maintenance overdue, resulted in gear failure.",1499.73,10.4
+WO-00096,2026-01-09,Distribution Centre B,Forklift,Maintenance Failure,"Preventive maintenance overdue, resulted in gear failure.",3363.05,4.5
+WO-00097,2025-12-09,Distribution Centre A,Sortation System,Normal Wear,"Drive chain showing significant wear, lubricated and replaced.",666.73,4.9
+WO-00098,2025-05-20,Distribution Centre B,ASRS Crane,Maintenance Failure,"Oil level not checked, pump ran dry and failed.",1397.63,5.7
+WO-00099,2024-11-06,Distribution Centre B,Pallet Wrapper,Maintenance Failure,"Filter not replaced on schedule, motor overheated.",1084.86,8.7
+WO-00100,2026-01-11,Distribution Centre A,ASRS Crane,Maintenance Failure,"Preventive maintenance overdue, resulted in gear failure.",1818.29,4.1
+WO-00101,2025-03-09,Distribution Centre A,Conveyor Belt,Supplier-Caused Failure,"Motor overheating, trays struggling to move. Drive motor replaced.",3196.28,16.3
+WO-00102,2025-01-12,Distribution Centre A,ASRS Crane,Operational Damage,"Incorrect product loaded into ASRS, collision with crane.",3292.7,12.6
+WO-00103,2025-09-19,Distribution Centre A,Sortation System,Normal Wear,"Brake pads worn to minimum thickness, replaced.",442.86,4.6
+WO-00104,2024-12-24,Distribution Centre A,Conveyor Belt,Operational Damage,"Forklift collision with dock door, frame bent.",1615.58,12.4
+WO-00105,2025-01-21,Distribution Centre B,Forklift,Normal Wear,"Belt tension lost due to stretch over time, adjusted and replaced.",1323.72,1.8
+WO-00106,2026-01-09,Distribution Centre B,Forklift,Operational Damage,Overloaded pallet caused conveyor jam and belt damage.,4497.57,7.1
+WO-00107,2026-01-16,Distribution Centre A,Refrigeration Unit,Maintenance Failure,"Preventive maintenance overdue, resulted in gear failure.",690.97,8.7
+WO-00108,2026-01-11,Distribution Centre B,Loading Dock Door,Normal Wear,"Belt tension lost due to stretch over time, adjusted and replaced.",594.65,1.9
+WO-00109,2024-10-21,Distribution Centre B,Forklift,Maintenance Failure,"Filter not replaced on schedule, motor overheated.",3143.15,11.5
+WO-00110,2025-08-29,Distribution Centre A,Loading Dock Door,Normal Wear,"Conveyor belt worn through, replaced as scheduled.",1429.26,1.6
+WO-00111,2025-04-02,Distribution Centre B,Sortation System,Operational Damage,"Load dropped onto roller conveyor, multiple rollers cracked.",1267.56,7.0
+WO-00112,2025-06-28,Distribution Centre B,ASRS Crane,Normal Wear,"Belt tension lost due to stretch over time, adjusted and replaced.",829.01,5.2
+WO-00113,2025-10-11,Distribution Centre A,Conveyor Belt,Supplier-Caused Failure,"Replacement motor seized after 3 weeks, same part number.",5913.22,17.8
+WO-00114,2025-12-03,Distribution Centre B,Conveyor Belt,Operational Damage,"Forklift collision with dock door, frame bent.",3289.53,6.6
+WO-00115,2024-10-27,Distribution Centre A,Refrigeration Unit,Operational Damage,Overloaded pallet caused conveyor jam and belt damage.,1668.43,14.2
+WO-00116,2024-11-27,Distribution Centre A,ASRS Crane,Maintenance Failure,"Preventive maintenance overdue, resulted in gear failure.",3406.28,5.2
+WO-00117,2025-02-09,Distribution Centre A,Loading Dock Door,Maintenance Failure,"Lubrication missed on last PM cycle, bearing seized.",3766.88,11.2
+WO-00118,2025-10-10,Distribution Centre B,Refrigeration Unit,Maintenance Failure,"Loose bolt not caught during inspection, caused misalignment.",3054.34,11.3
+WO-00119,2026-01-26,Distribution Centre A,Conveyor Belt,Design & Installation,"Cable routing caused chafing against frame, short circuit.",6117.74,17.3
+WO-00120,2024-12-24,Distribution Centre A,Conveyor Belt,Normal Wear,"Conveyor belt worn through, replaced as scheduled.",478.97,1.6
+WO-00121,2025-02-21,Distribution Centre B,Pallet Wrapper,Maintenance Failure,"Lubrication missed on last PM cycle, bearing seized.",3953.15,3.2
+WO-00122,2025-03-09,Distribution Centre B,ASRS Crane,Supplier-Caused Failure,"Supplied component failed within warranty period, no serial captured.",1400.63,10.1
+WO-00123,2026-01-22,Distribution Centre A,Refrigeration Unit,Operational Damage,"Incorrect product loaded into ASRS, collision with crane.",2552.84,9.7
+WO-00124,2025-10-11,Distribution Centre A,Refrigeration Unit,Supplier-Caused Failure,"Supplier part did not meet spec, caused premature failure.",3665.26,16.8
+WO-00125,2025-01-20,Distribution Centre A,Conveyor Belt,Operational Damage,"Load dropped onto roller conveyor, multiple rollers cracked.",5253.22,10.5
+WO-00126,2025-04-07,Distribution Centre A,Forklift,Maintenance Failure,"Filter not replaced on schedule, motor overheated.",2177.8,2.9
+WO-00127,2025-04-21,Distribution Centre B,Conveyor Belt,Operational Damage,"Forklift collision with dock door, frame bent.",4504.56,14.3
+WO-00128,2025-10-11,Distribution Centre B,Sortation System,Supplier-Caused Failure,"Replacement motor seized after 3 weeks, same part number.",2976.85,18.8
+WO-00129,2025-10-16,Distribution Centre B,Forklift,Design & Installation,"Incorrect bracket installed during commissioning, cracked under load.",7734.33,29.5
+WO-00130,2026-02-01,Distribution Centre A,Forklift,Design & Installation,"Incorrect bracket installed during commissioning, cracked under load.",9765.69,24.0
+WO-00131,2024-11-21,Distribution Centre B,Refrigeration Unit,Maintenance Failure,"Filter not replaced on schedule, motor overheated.",643.51,11.5
+WO-00132,2025-04-21,Distribution Centre B,Forklift,Maintenance Failure,"Oil level not checked, pump ran dry and failed.",2832.0,2.5
+WO-00133,2025-11-22,Distribution Centre B,Conveyor Belt,Maintenance Failure,"Preventive maintenance overdue, resulted in gear failure.",3715.77,8.8
+WO-00134,2025-10-29,Distribution Centre A,Pallet Wrapper,Operational Damage,"Incorrect product loaded into ASRS, collision with crane.",3556.64,4.3
+WO-00135,2025-03-09,Distribution Centre B,Refrigeration Unit,Supplier-Caused Failure,"Motor overheating, trays struggling to move. Drive motor replaced.",1584.77,14.2
+WO-00136,2024-12-15,Distribution Centre A,ASRS Crane,Maintenance Failure,"Filter not replaced on schedule, motor overheated.",1967.21,7.4
+WO-00137,2025-05-24,Distribution Centre A,Sortation System,Operational Damage,"Load dropped onto roller conveyor, multiple rollers cracked.",1187.08,10.7
+WO-00138,2025-05-17,Distribution Centre A,Pallet Wrapper,Normal Wear,"Roller bearing worn beyond tolerance, replaced unit.",1013.27,3.2
+WO-00139,2025-11-26,Distribution Centre A,Refrigeration Unit,Design & Installation,"Undersized motor for application, ran hot and failed.",5091.78,29.2
+WO-00140,2025-10-11,Distribution Centre B,Loading Dock Door,Supplier-Caused Failure,"Supplier part did not meet spec, caused premature failure.",6176.92,23.4
+WO-00141,2025-10-11,Distribution Centre A,ASRS Crane,Supplier-Caused Failure,"Motor shaft damaged, not letting trays convey. Motor replaced.",1941.51,9.7
+WO-00142,2025-03-18,Distribution Centre A,Conveyor Belt,Maintenance Failure,"Oil level not checked, pump ran dry and failed.",2036.38,7.6
+WO-00143,2025-05-28,Distribution Centre A,Pallet Wrapper,Design & Installation,"Undersized motor for application, ran hot and failed.",6237.21,26.7
+WO-00144,2024-11-26,Distribution Centre B,Forklift,Normal Wear,"Brake pads worn to minimum thickness, replaced.",1158.76,3.3
+WO-00145,2024-11-26,Distribution Centre B,Loading Dock Door,Normal Wear,"Belt tension lost due to stretch over time, adjusted and replaced.",678.84,2.2
+WO-00146,2025-08-01,Distribution Centre B,Refrigeration Unit,Normal Wear,"Conveyor belt worn through, replaced as scheduled.",285.56,1.3
+WO-00147,2025-03-09,Distribution Centre A,Sortation System,Supplier-Caused Failure,"Supplied component failed within warranty period, no serial captured.",5284.68,18.6
+WO-00148,2025-07-03,Distribution Centre A,Forklift,Design & Installation,"Poor weld quality on installation, joint failed under vibration.",7716.98,7.1
+WO-00149,2025-12-17,Distribution Centre A,Conveyor Belt,Operational Damage,"Load dropped onto roller conveyor, multiple rollers cracked.",5561.16,5.2
+WO-00150,2025-03-09,Distribution Centre B,ASRS Crane,Supplier-Caused Failure,"Supplied component failed within warranty period, no serial captured.",4016.02,21.4
+WO-00151,2025-02-17,Distribution Centre A,Sortation System,Normal Wear,"Conveyor belt worn through, replaced as scheduled.",1106.88,3.5
+WO-00152,2025-03-09,Distribution Centre A,Loading Dock Door,Supplier-Caused Failure,"Supplier part did not meet spec, caused premature failure.",1607.4,6.1
+WO-00153,2025-12-18,Distribution Centre B,Loading Dock Door,Maintenance Failure,"Preventive maintenance overdue, resulted in gear failure.",3304.59,3.8
+WO-00154,2025-12-20,Distribution Centre B,ASRS Crane,Normal Wear,"Brake pads worn to minimum thickness, replaced.",278.48,4.3
+WO-00155,2025-10-03,Distribution Centre A,Pallet Wrapper,Operational Damage,"Load dropped onto roller conveyor, multiple rollers cracked.",3630.4,11.4
+WO-00156,2024-10-31,Distribution Centre A,Conveyor Belt,Maintenance Failure,"Filter not replaced on schedule, motor overheated.",2260.0,2.0
+WO-00157,2025-05-04,Distribution Centre A,Forklift,Maintenance Failure,"Loose bolt not caught during inspection, caused misalignment.",1757.48,8.9
+WO-00158,2025-04-22,Distribution Centre A,Pallet Wrapper,Maintenance Failure,"Filter not replaced on schedule, motor overheated.",1903.39,5.5
+WO-00159,2025-03-09,Distribution Centre B,Sortation System,Supplier-Caused Failure,"Motor overheating, trays struggling to move. Drive motor replaced.",3736.05,13.4
+WO-00160,2025-03-09,Distribution Centre A,Forklift,Supplier-Caused Failure,"Supplied component failed within warranty period, no serial captured.",7617.78,5.0
+WO-00161,2025-05-29,Distribution Centre A,Conveyor Belt,Normal Wear,"Brake pads worn to minimum thickness, replaced.",260.59,5.2
+WO-00162,2024-10-13,Distribution Centre B,Forklift,Design & Installation,"Undersized motor for application, ran hot and failed.",4554.97,29.5
+WO-00163,2025-07-25,Distribution Centre A,Sortation System,Design & Installation,"Undersized motor for application, ran hot and failed.",8362.39,10.8
+WO-00164,2024-11-11,Distribution Centre A,ASRS Crane,Operational Damage,Operator error caused sortation arm to strike product.,1134.29,11.7
+WO-00165,2026-03-02,Distribution Centre A,Loading Dock Door,Normal Wear,"Roller bearing worn beyond tolerance, replaced unit.",292.06,2.4
+WO-00166,2024-11-22,Distribution Centre B,Loading Dock Door,Design & Installation,"Incorrect bracket installed during commissioning, cracked under load.",7989.22,15.4
+WO-00167,2026-02-07,Distribution Centre B,Conveyor Belt,Design & Installation,"Drain not installed to spec, water pooled in motor housing.",5337.16,28.2
+WO-00168,2025-11-15,Distribution Centre B,Conveyor Belt,Design & Installation,"Poor weld quality on installation, joint failed under vibration.",6800.52,20.4
+WO-00169,2025-02-02,Distribution Centre A,Refrigeration Unit,Normal Wear,"Brake pads worn to minimum thickness, replaced.",531.37,4.8
+WO-00170,2026-02-27,Distribution Centre A,Sortation System,Design & Installation,"Poor weld quality on installation, joint failed under vibration.",8880.23,17.4
+WO-00171,2025-10-11,Distribution Centre B,Forklift,Supplier-Caused Failure,"Motor shaft damaged, not letting trays convey. Motor replaced.",2014.95,8.7
+WO-00172,2024-11-26,Distribution Centre B,Pallet Wrapper,Normal Wear,"Belt tension lost due to stretch over time, adjusted and replaced.",229.46,4.4
+WO-00173,2025-10-11,Distribution Centre A,Loading Dock Door,Supplier-Caused Failure,"Supplier part did not meet spec, caused premature failure.",7139.55,8.4
+WO-00174,2025-12-22,Distribution Centre B,ASRS Crane,Operational Damage,Operator error caused sortation arm to strike product.,2106.5,10.1
+WO-00175,2024-10-17,Distribution Centre A,Refrigeration Unit,Maintenance Failure,"Loose bolt not caught during inspection, caused misalignment.",1631.03,8.8
+WO-00176,2025-10-10,Distribution Centre A,Sortation System,Normal Wear,"Roller bearing worn beyond tolerance, replaced unit.",813.14,3.0
+WO-00177,2026-01-20,Distribution Centre A,ASRS Crane,Operational Damage,"Forklift collision with dock door, frame bent.",5956.28,15.7
+WO-00178,2025-07-30,Distribution Centre B,Loading Dock Door,Maintenance Failure,"Oil level not checked, pump ran dry and failed.",1383.39,4.0
+WO-00179,2025-05-26,Distribution Centre B,Loading Dock Door,Design & Installation,"Incorrect bracket installed during commissioning, cracked under load.",3744.94,8.3
+WO-00180,2025-10-27,Distribution Centre A,Loading Dock Door,Normal Wear,"Brake pads worn to minimum thickness, replaced.",1093.74,1.2
+WO-00181,2026-02-08,Distribution Centre A,Forklift,Design & Installation,"Undersized motor for application, ran hot and failed.",5270.88,10.3
+WO-00182,2025-09-02,Distribution Centre B,Forklift,Operational Damage,"Load dropped onto roller conveyor, multiple rollers cracked.",4104.51,7.6
+WO-00183,2025-10-11,Distribution Centre B,Refrigeration Unit,Supplier-Caused Failure,"Supplier part did not meet spec, caused premature failure.",7325.7,7.9
+WO-00184,2024-11-29,Distribution Centre A,Sortation System,Maintenance Failure,"Preventive maintenance overdue, resulted in gear failure.",1641.04,8.5
+WO-00185,2024-12-24,Distribution Centre B,Loading Dock Door,Operational Damage,Overloaded pallet caused conveyor jam and belt damage.,2301.17,14.0
+WO-00186,2025-03-09,Distribution Centre A,Loading Dock Door,Supplier-Caused Failure,"Motor shaft damaged, not letting trays convey. Motor replaced.",1240.83,23.6
+WO-00187,2024-12-09,Distribution Centre B,Forklift,Normal Wear,"Drive chain showing significant wear, lubricated and replaced.",796.64,2.6
+WO-00188,2024-10-05,Distribution Centre A,Conveyor Belt,Design & Installation,"Incorrect bracket installed during commissioning, cracked under load.",3315.34,17.2
+WO-00189,2025-10-06,Distribution Centre B,Loading Dock Door,Design & Installation,"Incorrect bracket installed during commissioning, cracked under load.",3829.73,27.5
+WO-00190,2025-07-28,Distribution Centre A,ASRS Crane,Design & Installation,"Drain not installed to spec, water pooled in motor housing.",7489.6,12.1
+WO-00191,2025-05-20,Distribution Centre B,Pallet Wrapper,Design & Installation,"Undersized motor for application, ran hot and failed.",6333.99,10.7
+WO-00192,2025-10-11,Distribution Centre A,Sortation System,Supplier-Caused Failure,"Replacement motor seized after 3 weeks, same part number.",3070.08,22.3
+WO-00193,2026-01-13,Distribution Centre A,Loading Dock Door,Maintenance Failure,"Oil level not checked, pump ran dry and failed.",2462.21,6.3
+WO-00194,2024-11-09,Distribution Centre A,ASRS Crane,Normal Wear,"Belt tension lost due to stretch over time, adjusted and replaced.",1311.94,2.0
+WO-00195,2025-06-20,Distribution Centre A,Conveyor Belt,Design & Installation,"Incorrect bracket installed during commissioning, cracked under load.",1684.65,12.8
+WO-00196,2025-04-11,Distribution Centre B,Refrigeration Unit,Design & Installation,"Incorrect bracket installed during commissioning, cracked under load.",2397.14,29.6
+WO-00197,2025-06-15,Distribution Centre A,Refrigeration Unit,Maintenance Failure,"Oil level not checked, pump ran dry and failed.",847.59,10.4
+WO-00198,2025-04-06,Distribution Centre B,Refrigeration Unit,Maintenance Failure,"Lubrication missed on last PM cycle, bearing seized.",3509.11,3.4
+WO-00199,2025-03-09,Distribution Centre B,ASRS Crane,Supplier-Caused Failure,"Replacement motor seized after 3 weeks, same part number.",4608.81,19.7
+WO-00200,2025-05-02,Distribution Centre A,Forklift,Operational Damage,Operator error caused sortation arm to strike product.,3962.65,3.5
+WO-00201,2026-02-21,Distribution Centre B,Sortation System,Operational Damage,Operator error caused sortation arm to strike product.,4691.56,4.9
+WO-00202,2025-01-13,Distribution Centre B,ASRS Crane,Maintenance Failure,"Filter not replaced on schedule, motor overheated.",2833.39,7.5
+WO-00203,2025-03-09,Distribution Centre B,Pallet Wrapper,Supplier-Caused Failure,"Motor shaft damaged, not letting trays convey. Motor replaced.",3915.5,14.1
+WO-00204,2025-05-09,Distribution Centre B,Refrigeration Unit,Design & Installation,"Incorrect bracket installed during commissioning, cracked under load.",3636.51,7.7
+WO-00205,2025-09-02,Distribution Centre B,Forklift,Maintenance Failure,"Preventive maintenance overdue, resulted in gear failure.",3519.22,3.9
+WO-00206,2024-10-26,Distribution Centre B,Conveyor Belt,Design & Installation,"Undersized motor for application, ran hot and failed.",8101.62,26.4
+WO-00207,2026-03-08,Distribution Centre B,Forklift,Maintenance Failure,"Loose bolt not caught during inspection, caused misalignment.",1301.87,4.4
+WO-00208,2025-03-21,Distribution Centre B,Forklift,Normal Wear,"Belt tension lost due to stretch over time, adjusted and replaced.",711.35,5.9
+WO-00209,2025-09-28,Distribution Centre B,ASRS Crane,Maintenance Failure,"Lubrication missed on last PM cycle, bearing seized.",1788.66,7.6
+WO-00210,2025-03-09,Distribution Centre A,Refrigeration Unit,Supplier-Caused Failure,"Supplier part did not meet spec, caused premature failure.",1816.88,13.2
+WO-00211,2024-11-13,Distribution Centre A,Sortation System,Maintenance Failure,"Loose bolt not caught during inspection, caused misalignment.",2469.06,2.5
+WO-00212,2024-09-28,Distribution Centre B,Forklift,Maintenance Failure,"Filter not replaced on schedule, motor overheated.",3508.81,10.1
+WO-00213,2024-10-22,Distribution Centre B,Conveyor Belt,Operational Damage,Overloaded pallet caused conveyor jam and belt damage.,5720.79,14.6
+WO-00214,2024-10-01,Distribution Centre A,ASRS Crane,Operational Damage,"Forklift collision with dock door, frame bent.",1776.36,4.5
+WO-00215,2025-04-23,Distribution Centre A,Sortation System,Maintenance Failure,"Loose bolt not caught during inspection, caused misalignment.",1748.84,11.7
+WO-00216,2025-10-11,Distribution Centre B,Sortation System,Supplier-Caused Failure,"Supplier part did not meet spec, caused premature failure.",7362.1,17.9
+WO-00217,2025-05-03,Distribution Centre B,ASRS Crane,Normal Wear,"Brake pads worn to minimum thickness, replaced.",1475.0,5.5
+WO-00218,2025-08-12,Distribution Centre A,Refrigeration Unit,Normal Wear,"Brake pads worn to minimum thickness, replaced.",1184.27,5.7
+WO-00219,2025-02-12,Distribution Centre A,ASRS Crane,Design & Installation,"Cable routing caused chafing against frame, short circuit.",3205.27,26.3
+WO-00220,2026-01-19,Distribution Centre A,Pallet Wrapper,Maintenance Failure,"Filter not replaced on schedule, motor overheated.",1826.56,8.8
+WO-00221,2025-03-09,Distribution Centre B,Loading Dock Door,Supplier-Caused Failure,"Supplied component failed within warranty period, no serial captured.",7812.07,20.1
+WO-00222,2025-01-09,Distribution Centre B,Forklift,Maintenance Failure,"Loose bolt not caught during inspection, caused misalignment.",729.7,9.5
+WO-00223,2025-10-11,Distribution Centre A,Loading Dock Door,Supplier-Caused Failure,"Supplied component failed within warranty period, no serial captured.",3085.81,16.9
+WO-00224,2026-03-17,Distribution Centre B,Sortation System,Operational Damage,"Incorrect product loaded into ASRS, collision with crane.",2875.96,5.8
+WO-00225,2025-03-09,Distribution Centre A,Sortation System,Supplier-Caused Failure,"Motor shaft damaged, not letting trays convey. Motor replaced.",6917.93,16.3
+WO-00226,2025-02-06,Distribution Centre A,Sortation System,Normal Wear,"Brake pads worn to minimum thickness, replaced.",1052.29,1.1
+WO-00227,2025-03-09,Distribution Centre B,Pallet Wrapper,Supplier-Caused Failure,"Replacement motor seized after 3 weeks, same part number.",5204.76,19.6
+WO-00228,2025-08-14,Distribution Centre B,Refrigeration Unit,Design & Installation,"Drain not installed to spec, water pooled in motor housing.",7388.66,12.9
+WO-00229,2024-12-30,Distribution Centre A,Conveyor Belt,Design & Installation,"Poor weld quality on installation, joint failed under vibration.",8714.98,6.8
+WO-00230,2025-06-30,Distribution Centre B,Loading Dock Door,Normal Wear,"Belt tension lost due to stretch over time, adjusted and replaced.",1046.49,1.1
+WO-00231,2025-09-24,Distribution Centre B,Pallet Wrapper,Maintenance Failure,"Preventive maintenance overdue, resulted in gear failure.",1767.42,9.9
+WO-00232,2025-07-08,Distribution Centre A,Refrigeration Unit,Design & Installation,"Undersized motor for application, ran hot and failed.",7660.78,28.7
+WO-00233,2026-01-11,Distribution Centre A,ASRS Crane,Normal Wear,"Belt tension lost due to stretch over time, adjusted and replaced.",1256.45,4.4
+WO-00234,2024-10-12,Distribution Centre A,Sortation System,Operational Damage,"Forklift collision with dock door, frame bent.",3393.92,10.7
+WO-00235,2025-09-29,Distribution Centre A,Refrigeration Unit,Design & Installation,"Poor weld quality on installation, joint failed under vibration.",2397.28,17.9
+WO-00236,2026-02-22,Distribution Centre A,Sortation System,Maintenance Failure,"Lubrication missed on last PM cycle, bearing seized.",1896.98,8.5
+WO-00237,2025-03-09,Distribution Centre B,Sortation System,Supplier-Caused Failure,"Supplier part did not meet spec, caused premature failure.",7963.68,7.6
+WO-00238,2025-10-04,Distribution Centre B,Refrigeration Unit,Normal Wear,"Drive chain showing significant wear, lubricated and replaced.",333.8,4.4
+WO-00239,2025-08-30,Distribution Centre A,ASRS Crane,Normal Wear,"Roller bearing worn beyond tolerance, replaced unit.",1003.07,4.4
+WO-00240,2025-08-01,Distribution Centre A,Forklift,Normal Wear,"Conveyor belt worn through, replaced as scheduled.",924.55,2.8
+WO-00241,2025-08-27,Distribution Centre A,Sortation System,Maintenance Failure,"Preventive maintenance overdue, resulted in gear failure.",3001.79,7.9
+WO-00242,2025-11-16,Distribution Centre A,Loading Dock Door,Design & Installation,"Cable routing caused chafing against frame, short circuit.",8474.71,23.3
+WO-00243,2025-10-11,Distribution Centre B,Pallet Wrapper,Supplier-Caused Failure,"Supplied component failed within warranty period, no serial captured.",6895.65,20.3
+WO-00244,2024-10-08,Distribution Centre A,ASRS Crane,Design & Installation,"Cable routing caused chafing against frame, short circuit.",4143.55,22.0
+WO-00245,2025-10-19,Distribution Centre A,Sortation System,Operational Damage,Operator error caused sortation arm to strike product.,1169.81,9.1
+WO-00246,2025-06-06,Distribution Centre B,Refrigeration Unit,Normal Wear,"Conveyor belt worn through, replaced as scheduled.",407.82,2.9
+WO-00247,2025-01-31,Distribution Centre A,Conveyor Belt,Normal Wear,"Conveyor belt worn through, replaced as scheduled.",501.75,3.2
+WO-00248,2025-03-09,Distribution Centre A,ASRS Crane,Supplier-Caused Failure,"Supplier part did not meet spec, caused premature failure.",1052.61,6.6
+WO-00249,2026-01-09,Distribution Centre A,Refrigeration Unit,Maintenance Failure,"Lubrication missed on last PM cycle, bearing seized.",828.8,11.7
+WO-00250,2025-10-11,Distribution Centre B,Forklift,Supplier-Caused Failure,"Motor shaft damaged, not letting trays convey. Motor replaced.",5148.86,5.5
+WO-00251,2025-10-11,Distribution Centre B,ASRS Crane,Supplier-Caused Failure,"Motor shaft damaged, not letting trays convey. Motor replaced.",7335.49,19.2
+WO-00252,2025-02-15,Distribution Centre A,Forklift,Operational Damage,Operator error caused sortation arm to strike product.,1123.01,3.1
+WO-00253,2026-01-14,Distribution Centre A,Refrigeration Unit,Normal Wear,"Brake pads worn to minimum thickness, replaced.",871.85,2.6
+WO-00254,2025-01-01,Distribution Centre B,Refrigeration Unit,Maintenance Failure,"Loose bolt not caught during inspection, caused misalignment.",3528.75,6.8
+WO-00255,2025-06-29,Distribution Centre A,Conveyor Belt,Normal Wear,"Conveyor belt worn through, replaced as scheduled.",238.87,2.4
+WO-00256,2025-04-24,Distribution Centre A,Forklift,Normal Wear,"Drive chain showing significant wear, lubricated and replaced.",918.29,3.1
+WO-00257,2025-11-20,Distribution Centre B,Pallet Wrapper,Design & Installation,"Drain not installed to spec, water pooled in motor housing.",4017.48,11.6
+WO-00258,2024-12-18,Distribution Centre A,Pallet Wrapper,Normal Wear,"Drive chain showing significant wear, lubricated and replaced.",621.4,4.3
+WO-00259,2025-07-26,Distribution Centre B,Refrigeration Unit,Operational Damage,Overloaded pallet caused conveyor jam and belt damage.,4606.74,10.6
+WO-00260,2025-03-09,Distribution Centre A,Loading Dock Door,Supplier-Caused Failure,"Supplier part did not meet spec, caused premature failure.",2260.12,13.4
+WO-00261,2024-11-09,Distribution Centre A,Loading Dock Door,Design & Installation,"Drain not installed to spec, water pooled in motor housing.",3751.64,26.9
+WO-00262,2025-11-20,Distribution Centre B,Pallet Wrapper,Maintenance Failure,"Filter not replaced on schedule, motor overheated.",3663.07,7.5
+WO-00263,2025-11-05,Distribution Centre B,Refrigeration Unit,Design & Installation,"Incorrect bracket installed during commissioning, cracked under load.",7025.22,9.6
+WO-00264,2025-10-12,Distribution Centre B,Forklift,Design & Installation,"Drain not installed to spec, water pooled in motor housing.",8163.04,24.2
+WO-00265,2024-11-13,Distribution Centre A,Sortation System,Normal Wear,"Belt tension lost due to stretch over time, adjusted and replaced.",1426.13,5.5
+WO-00266,2026-01-06,Distribution Centre A,Loading Dock Door,Design & Installation,"Poor weld quality on installation, joint failed under vibration.",4035.81,23.7
+WO-00267,2025-03-09,Distribution Centre B,Refrigeration Unit,Supplier-Caused Failure,"Motor shaft damaged, not letting trays convey. Motor replaced.",6799.87,18.9
+WO-00268,2025-06-26,Distribution Centre A,ASRS Crane,Design & Installation,"Undersized motor for application, ran hot and failed.",3170.57,29.3
+WO-00269,2026-02-12,Distribution Centre A,Conveyor Belt,Normal Wear,"Drive chain showing significant wear, lubricated and replaced.",1318.41,2.6
+WO-00270,2025-11-01,Distribution Centre B,Forklift,Operational Damage,"Load dropped onto roller conveyor, multiple rollers cracked.",5216.22,14.1
+WO-00271,2025-09-19,Distribution Centre A,Sortation System,Design & Installation,"Poor weld quality on installation, joint failed under vibration.",5415.6,15.0
+WO-00272,2026-01-23,Distribution Centre A,Loading Dock Door,Operational Damage,"Load dropped onto roller conveyor, multiple rollers cracked.",2957.96,7.2
+WO-00273,2024-10-19,Distribution Centre A,Sortation System,Design & Installation,"Drain not installed to spec, water pooled in motor housing.",5223.55,8.7
+WO-00274,2025-03-09,Distribution Centre A,Forklift,Supplier-Caused Failure,"Motor shaft damaged, not letting trays convey. Motor replaced.",1378.8,17.5
+WO-00275,2025-03-16,Distribution Centre B,Conveyor Belt,Maintenance Failure,"Filter not replaced on schedule, motor overheated.",1666.23,5.4
+WO-00276,2025-08-24,Distribution Centre B,Sortation System,Design & Installation,"Cable routing caused chafing against frame, short circuit.",9819.2,11.4
+WO-00277,2026-03-03,Distribution Centre B,Pallet Wrapper,Normal Wear,"Belt tension lost due to stretch over time, adjusted and replaced.",496.5,3.5
+WO-00278,2026-01-29,Distribution Centre A,Sortation System,Normal Wear,"Conveyor belt worn through, replaced as scheduled.",233.47,2.0
+WO-00279,2025-10-11,Distribution Centre A,Conveyor Belt,Supplier-Caused Failure,"Replacement motor seized after 3 weeks, same part number.",1559.06,4.9
+WO-00280,2025-06-29,Distribution Centre B,ASRS Crane,Maintenance Failure,"Oil level not checked, pump ran dry and failed.",2090.62,11.2
+WO-00281,2025-11-06,Distribution Centre A,Pallet Wrapper,Normal Wear,"Belt tension lost due to stretch over time, adjusted and replaced.",919.04,3.8
+WO-00282,2025-05-09,Distribution Centre B,Loading Dock Door,Maintenance Failure,"Loose bolt not caught during inspection, caused misalignment.",1239.62,3.0
+WO-00283,2025-07-12,Distribution Centre B,Refrigeration Unit,Maintenance Failure,"Filter not replaced on schedule, motor overheated.",1804.15,7.8
+WO-00284,2025-03-02,Distribution Centre B,Loading Dock Door,Normal Wear,"Conveyor belt worn through, replaced as scheduled.",1060.2,5.8
+WO-00285,2025-05-19,Distribution Centre B,Conveyor Belt,Normal Wear,"Roller bearing worn beyond tolerance, replaced unit.",253.4,3.7
+WO-00286,2025-10-11,Distribution Centre B,Sortation System,Supplier-Caused Failure,"Supplied component failed within warranty period, no serial captured.",1675.41,13.5
+WO-00287,2024-10-30,Distribution Centre A,Loading Dock Door,Normal Wear,"Conveyor belt worn through, replaced as scheduled.",828.53,2.2
+WO-00288,2024-12-09,Distribution Centre A,ASRS Crane,Operational Damage,"Incorrect product loaded into ASRS, collision with crane.",1532.06,4.2
+WO-00289,2025-03-14,Distribution Centre B,Conveyor Belt,Operational Damage,Overloaded pallet caused conveyor jam and belt damage.,1150.2,5.1
+WO-00290,2025-09-05,Distribution Centre A,Loading Dock Door,Operational Damage,"Incorrect product loaded into ASRS, collision with crane.",1229.85,8.1
+WO-00291,2025-05-29,Distribution Centre A,Sortation System,Normal Wear,"Drive chain showing significant wear, lubricated and replaced.",1212.46,1.7
+WO-00292,2025-03-30,Distribution Centre B,Pallet Wrapper,Normal Wear,"Belt tension lost due to stretch over time, adjusted and replaced.",483.6,5.0
+WO-00293,2025-10-11,Distribution Centre B,Sortation System,Supplier-Caused Failure,"Supplier part did not meet spec, caused premature failure.",7669.12,11.9
+WO-00294,2025-10-11,Distribution Centre B,Refrigeration Unit,Supplier-Caused Failure,"Motor overheating, trays struggling to move. Drive motor replaced.",7609.65,4.3
+WO-00295,2025-11-23,Distribution Centre B,Conveyor Belt,Maintenance Failure,"Lubrication missed on last PM cycle, bearing seized.",3322.87,8.2
+WO-00296,2025-07-21,Distribution Centre A,Pallet Wrapper,Design & Installation,"Incorrect bracket installed during commissioning, cracked under load.",9804.0,13.2
+WO-00297,2025-04-08,Distribution Centre B,ASRS Crane,Design & Installation,"Poor weld quality on installation, joint failed under vibration.",7579.11,31.2
+WO-00298,2025-02-03,Distribution Centre A,Refrigeration Unit,Design & Installation,"Drain not installed to spec, water pooled in motor housing.",7831.75,6.7
+WO-00299,2025-10-18,Distribution Centre A,ASRS Crane,Normal Wear,"Drive chain showing significant wear, lubricated and replaced.",1182.58,5.2
+WO-00300,2024-09-28,Distribution Centre B,Loading Dock Door,Maintenance Failure,"Oil level not checked, pump ran dry and failed.",1248.73,5.2
+WO-00301,2025-02-23,Distribution Centre A,Loading Dock Door,Operational Damage,Overloaded pallet caused conveyor jam and belt damage.,932.0,3.8
+WO-00302,2025-07-01,Distribution Centre B,Conveyor Belt,Normal Wear,"Conveyor belt worn through, replaced as scheduled.",555.54,4.7
+WO-00303,2026-01-18,Distribution Centre A,Refrigeration Unit,Design & Installation,"Undersized motor for application, ran hot and failed.",3771.97,17.3
+WO-00304,2025-10-11,Distribution Centre A,Refrigeration Unit,Supplier-Caused Failure,"Replacement motor seized after 3 weeks, same part number.",1354.36,10.8
+WO-00305,2025-12-14,Distribution Centre B,Loading Dock Door,Maintenance Failure,"Filter not replaced on schedule, motor overheated.",1513.42,2.6
+WO-00306,2025-11-06,Distribution Centre B,Sortation System,Normal Wear,"Roller bearing worn beyond tolerance, replaced unit.",988.85,2.2
+WO-00307,2025-02-19,Distribution Centre A,ASRS Crane,Design & Installation,"Poor weld quality on installation, joint failed under vibration.",8196.27,6.9
+WO-00308,2025-10-11,Distribution Centre B,ASRS Crane,Supplier-Caused Failure,"Replacement motor seized after 3 weeks, same part number.",2780.94,16.5
+WO-00309,2025-10-11,Distribution Centre A,Refrigeration Unit,Supplier-Caused Failure,"Supplier part did not meet spec, caused premature failure.",4640.5,10.1
+WO-00310,2025-06-19,Distribution Centre B,Pallet Wrapper,Normal Wear,"Belt tension lost due to stretch over time, adjusted and replaced.",327.16,5.5
+WO-00311,2025-03-09,Distribution Centre B,Loading Dock Door,Supplier-Caused Failure,"Supplied component failed within warranty period, no serial captured.",7186.54,6.5
+WO-00312,2025-04-23,Distribution Centre B,Conveyor Belt,Normal Wear,"Brake pads worn to minimum thickness, replaced.",302.35,3.5
+WO-00313,2024-10-08,Distribution Centre A,ASRS Crane,Maintenance Failure,"Filter not replaced on schedule, motor overheated.",530.04,10.8
+WO-00314,2024-11-06,Distribution Centre B,Loading Dock Door,Normal Wear,"Brake pads worn to minimum thickness, replaced.",760.07,5.4
+WO-00315,2025-04-16,Distribution Centre B,Forklift,Normal Wear,"Drive chain showing significant wear, lubricated and replaced.",988.94,2.6
+WO-00316,2025-04-28,Distribution Centre B,Conveyor Belt,Operational Damage,Operator error caused sortation arm to strike product.,3354.7,7.8
+WO-00317,2025-08-31,Distribution Centre B,Conveyor Belt,Normal Wear,"Belt tension lost due to stretch over time, adjusted and replaced.",619.2,1.1
+WO-00318,2024-11-27,Distribution Centre A,Forklift,Operational Damage,"Incorrect product loaded into ASRS, collision with crane.",2482.53,3.3
+WO-00319,2025-02-13,Distribution Centre B,Pallet Wrapper,Operational Damage,"Load dropped onto roller conveyor, multiple rollers cracked.",2915.63,3.9
+WO-00320,2025-11-06,Distribution Centre A,Forklift,Normal Wear,"Roller bearing worn beyond tolerance, replaced unit.",963.13,1.0
+WO-00321,2025-05-02,Distribution Centre B,Forklift,Normal Wear,"Belt tension lost due to stretch over time, adjusted and replaced.",1037.22,1.5
+WO-00322,2025-03-09,Distribution Centre B,Conveyor Belt,Supplier-Caused Failure,"Supplied component failed within warranty period, no serial captured.",4052.64,21.2
+WO-00323,2025-10-11,Distribution Centre A,Conveyor Belt,Supplier-Caused Failure,"Supplier part did not meet spec, caused premature failure.",2495.98,5.2
+WO-00324,2024-12-06,Distribution Centre B,Forklift,Operational Damage,"Incorrect product loaded into ASRS, collision with crane.",4272.6,14.9
+WO-00325,2024-10-02,Distribution Centre B,ASRS Crane,Operational Damage,"Forklift collision with dock door, frame bent.",3597.16,12.0
+WO-00326,2025-07-30,Distribution Centre B,Forklift,Maintenance Failure,"Preventive maintenance overdue, resulted in gear failure.",1947.64,9.2
+WO-00327,2025-07-06,Distribution Centre A,Conveyor Belt,Design & Installation,"Incorrect bracket installed during commissioning, cracked under load.",3761.47,30.1
+WO-00328,2025-10-11,Distribution Centre A,Pallet Wrapper,Supplier-Caused Failure,"Motor shaft damaged, not letting trays convey. Motor replaced.",1640.72,20.5
+WO-00329,2026-03-14,Distribution Centre B,Loading Dock Door,Maintenance Failure,"Filter not replaced on schedule, motor overheated.",1639.67,6.4
+WO-00330,2025-08-29,Distribution Centre A,ASRS Crane,Operational Damage,Operator error caused sortation arm to strike product.,5722.6,6.6
+WO-00331,2025-05-11,Distribution Centre A,Refrigeration Unit,Maintenance Failure,"Oil level not checked, pump ran dry and failed.",1878.73,2.5
+WO-00332,2025-02-06,Distribution Centre B,ASRS Crane,Operational Damage,Overloaded pallet caused conveyor jam and belt damage.,1759.53,3.7
+WO-00333,2025-10-07,Distribution Centre B,Conveyor Belt,Normal Wear,"Brake pads worn to minimum thickness, replaced.",842.2,1.8
+WO-00334,2025-05-14,Distribution Centre B,Pallet Wrapper,Design & Installation,"Incorrect bracket installed during commissioning, cracked under load.",6895.63,20.0
+WO-00335,2024-11-23,Distribution Centre A,Refrigeration Unit,Design & Installation,"Cable routing caused chafing against frame, short circuit.",5034.47,7.7
+WO-00336,2024-12-08,Distribution Centre B,Conveyor Belt,Design & Installation,"Incorrect bracket installed during commissioning, cracked under load.",6454.39,10.9
+WO-00337,2025-04-19,Distribution Centre B,ASRS Crane,Design & Installation,"Cable routing caused chafing against frame, short circuit.",7353.42,8.0
+WO-00338,2025-06-25,Distribution Centre A,Loading Dock Door,Operational Damage,Overloaded pallet caused conveyor jam and belt damage.,862.39,10.4
+WO-00339,2025-04-13,Distribution Centre A,Loading Dock Door,Design & Installation,"Drain not installed to spec, water pooled in motor housing.",9335.87,28.7
+WO-00340,2025-12-11,Distribution Centre B,Forklift,Design & Installation,"Drain not installed to spec, water pooled in motor housing.",5990.2,25.2
+WO-00341,2025-09-08,Distribution Centre A,Sortation System,Operational Damage,"Load dropped onto roller conveyor, multiple rollers cracked.",2080.62,14.8
+WO-00342,2025-08-28,Distribution Centre A,Pallet Wrapper,Operational Damage,"Incorrect product loaded into ASRS, collision with crane.",2779.94,8.3
+WO-00343,2025-08-18,Distribution Centre B,Refrigeration Unit,Normal Wear,"Conveyor belt worn through, replaced as scheduled.",1490.22,1.4
+WO-00344,2025-03-09,Distribution Centre B,Forklift,Supplier-Caused Failure,"Motor overheating, trays struggling to move. Drive motor replaced.",7381.62,12.3
+WO-00345,2025-02-12,Distribution Centre B,Loading Dock Door,Operational Damage,Overloaded pallet caused conveyor jam and belt damage.,2962.52,9.2
+WO-00346,2025-08-22,Distribution Centre B,Pallet Wrapper,Operational Damage,"Incorrect product loaded into ASRS, collision with crane.",3590.69,5.1
+WO-00347,2025-03-09,Distribution Centre B,Refrigeration Unit,Supplier-Caused Failure,"Supplied component failed within warranty period, no serial captured.",4132.69,6.5
+WO-00348,2024-11-18,Distribution Centre B,Forklift,Maintenance Failure,"Lubrication missed on last PM cycle, bearing seized.",1152.75,8.8
+WO-00349,2025-04-08,Distribution Centre A,Sortation System,Normal Wear,"Belt tension lost due to stretch over time, adjusted and replaced.",1173.89,5.7
+WO-00350,2025-11-07,Distribution Centre A,Loading Dock Door,Normal Wear,"Roller bearing worn beyond tolerance, replaced unit.",805.0,5.3
+WO-00351,2025-10-11,Distribution Centre B,Pallet Wrapper,Supplier-Caused Failure,"Replacement motor seized after 3 weeks, same part number.",2051.29,17.9
+WO-00352,2025-01-17,Distribution Centre B,ASRS Crane,Maintenance Failure,"Preventive maintenance overdue, resulted in gear failure.",736.66,5.5
+WO-00353,2025-03-09,Distribution Centre B,Loading Dock Door,Supplier-Caused Failure,"Motor shaft damaged, not letting trays convey. Motor replaced.",7028.11,16.9
+WO-00354,2025-05-08,Distribution Centre B,Refrigeration Unit,Design & Installation,"Cable routing caused chafing against frame, short circuit.",1957.11,17.0
+WO-00355,2025-03-09,Distribution Centre B,Refrigeration Unit,Supplier-Caused Failure,"Motor overheating, trays struggling to move. Drive motor replaced.",3535.03,14.7
+WO-00356,2025-01-25,Distribution Centre B,Conveyor Belt,Normal Wear,"Roller bearing worn beyond tolerance, replaced unit.",490.86,1.9
+WO-00357,2025-10-11,Distribution Centre B,Refrigeration Unit,Supplier-Caused Failure,"Supplied component failed within warranty period, no serial captured.",7475.81,16.8
+WO-00358,2025-02-12,Distribution Centre B,Pallet Wrapper,Operational Damage,"Forklift collision with dock door, frame bent.",2965.83,9.8
+WO-00359,2025-10-11,Distribution Centre B,Conveyor Belt,Supplier-Caused Failure,"Motor shaft damaged, not letting trays convey. Motor replaced.",4990.53,11.1
+WO-00360,2025-12-14,Distribution Centre B,Pallet Wrapper,Maintenance Failure,"Oil level not checked, pump ran dry and failed.",3355.76,8.6
+WO-00361,2025-02-08,Distribution Centre B,Pallet Wrapper,Design & Installation,"Cable routing caused chafing against frame, short circuit.",4742.48,18.7
+WO-00362,2026-02-09,Distribution Centre A,Sortation System,Maintenance Failure,"Lubrication missed on last PM cycle, bearing seized.",2325.6,5.3
+WO-00363,2025-12-16,Distribution Centre A,ASRS Crane,Design & Installation,"Undersized motor for application, ran hot and failed.",5540.88,26.4
+WO-00364,2025-10-26,Distribution Centre A,Sortation System,Normal Wear,"Roller bearing worn beyond tolerance, replaced unit.",362.69,1.6
+WO-00365,2025-12-10,Distribution Centre B,Conveyor Belt,Operational Damage,"Load dropped onto roller conveyor, multiple rollers cracked.",3033.51,10.4
+WO-00366,2025-08-16,Distribution Centre B,Pallet Wrapper,Design & Installation,"Incorrect bracket installed during commissioning, cracked under load.",9891.68,29.0
+WO-00367,2025-10-09,Distribution Centre A,Loading Dock Door,Maintenance Failure,"Filter not replaced on schedule, motor overheated.",3467.89,8.9
+WO-00368,2025-04-03,Distribution Centre A,ASRS Crane,Normal Wear,"Roller bearing worn beyond tolerance, replaced unit.",1121.74,3.8
+WO-00369,2025-03-09,Distribution Centre B,Conveyor Belt,Supplier-Caused Failure,"Supplier part did not meet spec, caused premature failure.",5883.46,11.3
+WO-00370,2026-03-14,Distribution Centre A,Sortation System,Maintenance Failure,"Lubrication missed on last PM cycle, bearing seized.",3692.04,3.0
+WO-00371,2024-10-10,Distribution Centre A,Pallet Wrapper,Maintenance Failure,"Loose bolt not caught during inspection, caused misalignment.",2202.1,6.8
+WO-00372,2025-04-27,Distribution Centre B,Loading Dock Door,Design & Installation,"Cable routing caused chafing against frame, short circuit.",3268.41,28.8
+WO-00373,2025-03-09,Distribution Centre A,Pallet Wrapper,Supplier-Caused Failure,"Replacement motor seized after 3 weeks, same part number.",4018.73,20.2
+WO-00374,2024-12-08,Distribution Centre B,Loading Dock Door,Operational Damage,"Incorrect product loaded into ASRS, collision with crane.",3596.51,11.5
+WO-00375,2025-03-09,Distribution Centre A,Refrigeration Unit,Supplier-Caused Failure,"Supplied component failed within warranty period, no serial captured.",2886.52,8.7
+WO-00376,2025-10-11,Distribution Centre B,Refrigeration Unit,Supplier-Caused Failure,"Supplied component failed within warranty period, no serial captured.",1159.99,20.8
+WO-00377,2024-10-24,Distribution Centre B,ASRS Crane,Operational Damage,"Forklift collision with dock door, frame bent.",4707.3,14.6
+WO-00378,2025-03-09,Distribution Centre A,Forklift,Supplier-Caused Failure,"Replacement motor seized after 3 weeks, same part number.",5577.02,18.5
+WO-00379,2025-10-11,Distribution Centre B,Forklift,Supplier-Caused Failure,"Supplier part did not meet spec, caused premature failure.",5819.81,23.6
+WO-00380,2025-01-01,Distribution Centre B,Forklift,Normal Wear,"Drive chain showing significant wear, lubricated and replaced.",479.65,3.2
+WO-00381,2025-01-15,Distribution Centre A,Pallet Wrapper,Operational Damage,"Load dropped onto roller conveyor, multiple rollers cracked.",4472.61,14.2
+WO-00382,2025-07-09,Distribution Centre A,Forklift,Operational Damage,"Load dropped onto roller conveyor, multiple rollers cracked.",4734.24,14.4
+WO-00383,2025-10-11,Distribution Centre B,Conveyor Belt,Supplier-Caused Failure,"Replacement motor seized after 3 weeks, same part number.",3676.2,9.4
+WO-00384,2025-10-11,Distribution Centre B,ASRS Crane,Supplier-Caused Failure,"Replacement motor seized after 3 weeks, same part number.",2990.39,18.5
+WO-00385,2026-02-22,Distribution Centre B,Sortation System,Operational Damage,"Load dropped onto roller conveyor, multiple rollers cracked.",2570.82,9.9
+WO-00386,2025-04-02,Distribution Centre B,Conveyor Belt,Maintenance Failure,"Preventive maintenance overdue, resulted in gear failure.",1451.96,7.1
+WO-00387,2025-06-09,Distribution Centre A,Sortation System,Maintenance Failure,"Lubrication missed on last PM cycle, bearing seized.",833.81,11.5
+WO-00388,2025-09-28,Distribution Centre A,Pallet Wrapper,Design & Installation,"Poor weld quality on installation, joint failed under vibration.",6246.95,29.4
+WO-00389,2025-05-25,Distribution Centre B,Refrigeration Unit,Operational Damage,"Forklift collision with dock door, frame bent.",2770.72,11.9
+WO-00390,2025-03-09,Distribution Centre B,Forklift,Supplier-Caused Failure,"Supplier part did not meet spec, caused premature failure.",1548.45,17.8
+WO-00391,2024-12-03,Distribution Centre B,Conveyor Belt,Design & Installation,"Cable routing caused chafing against frame, short circuit.",7871.72,21.1
+WO-00392,2025-01-11,Distribution Centre A,Sortation System,Normal Wear,"Roller bearing worn beyond tolerance, replaced unit.",1470.18,1.6
+WO-00393,2025-10-11,Distribution Centre B,ASRS Crane,Supplier-Caused Failure,"Replacement motor seized after 3 weeks, same part number.",7745.26,4.8
+WO-00394,2025-07-18,Distribution Centre B,Pallet Wrapper,Operational Damage,"Incorrect product loaded into ASRS, collision with crane.",3205.88,9.6
+WO-00395,2025-01-01,Distribution Centre B,Forklift,Maintenance Failure,"Filter not replaced on schedule, motor overheated.",3574.3,2.9
+WO-00396,2024-12-31,Distribution Centre B,ASRS Crane,Normal Wear,"Drive chain showing significant wear, lubricated and replaced.",512.11,1.2
+WO-00397,2024-11-01,Distribution Centre B,Loading Dock Door,Operational Damage,"Forklift collision with dock door, frame bent.",4359.17,7.5
+WO-00398,2025-08-09,Distribution Centre B,Refrigeration Unit,Normal Wear,"Belt tension lost due to stretch over time, adjusted and replaced.",1018.54,3.1
+WO-00399,2024-12-20,Distribution Centre A,Loading Dock Door,Maintenance Failure,"Oil level not checked, pump ran dry and failed.",2758.33,8.4
+WO-00400,2025-01-08,Distribution Centre B,Pallet Wrapper,Maintenance Failure,"Oil level not checked, pump ran dry and failed.",3043.4,5.5
+WO-00401,2025-03-06,Distribution Centre B,Forklift,Maintenance Failure,"Filter not replaced on schedule, motor overheated.",3176.18,2.3
+WO-00402,2025-08-23,Distribution Centre A,ASRS Crane,Operational Damage,"Load dropped onto roller conveyor, multiple rollers cracked.",3424.15,14.6
+WO-00403,2025-12-23,Distribution Centre B,Forklift,Normal Wear,"Conveyor belt worn through, replaced as scheduled.",1496.65,4.4
+WO-00404,2025-06-02,Distribution Centre B,Pallet Wrapper,Design & Installation,"Incorrect bracket installed during commissioning, cracked under load.",4968.32,25.7
+WO-00405,2026-02-20,Distribution Centre A,Refrigeration Unit,Design & Installation,"Cable routing caused chafing against frame, short circuit.",4959.47,8.7
+WO-00406,2024-11-13,Distribution Centre B,Conveyor Belt,Operational Damage,"Forklift collision with dock door, frame bent.",975.09,8.0
+WO-00407,2024-12-31,Distribution Centre A,Loading Dock Door,Normal Wear,"Roller bearing worn beyond tolerance, replaced unit.",543.63,3.1
+WO-00408,2025-04-13,Distribution Centre B,Loading Dock Door,Operational Damage,Overloaded pallet caused conveyor jam and belt damage.,2415.0,7.8
+WO-00409,2025-03-09,Distribution Centre A,Forklift,Supplier-Caused Failure,"Motor shaft damaged, not letting trays convey. Motor replaced.",4936.65,13.2
+WO-00410,2026-02-21,Distribution Centre B,Conveyor Belt,Operational Damage,Operator error caused sortation arm to strike product.,4017.28,11.8
+WO-00411,2025-09-05,Distribution Centre B,ASRS Crane,Maintenance Failure,"Filter not replaced on schedule, motor overheated.",1511.62,4.9
+WO-00412,2025-08-15,Distribution Centre B,Sortation System,Operational Damage,Overloaded pallet caused conveyor jam and belt damage.,1355.39,6.8
+WO-00413,2025-11-27,Distribution Centre A,Sortation System,Design & Installation,"Incorrect bracket installed during commissioning, cracked under load.",4004.82,12.5
+WO-00414,2025-03-01,Distribution Centre B,Loading Dock Door,Design & Installation,"Undersized motor for application, ran hot and failed.",3569.43,21.6
+WO-00415,2024-12-28,Distribution Centre A,Conveyor Belt,Design & Installation,"Cable routing caused chafing against frame, short circuit.",4292.55,15.9
+WO-00416,2025-08-14,Distribution Centre A,Sortation System,Design & Installation,"Undersized motor for application, ran hot and failed.",8601.48,25.9
+WO-00417,2025-07-17,Distribution Centre B,Forklift,Maintenance Failure,"Lubrication missed on last PM cycle, bearing seized.",1278.19,10.8
+WO-00418,2025-10-16,Distribution Centre A,Conveyor Belt,Maintenance Failure,"Loose bolt not caught during inspection, caused misalignment.",3775.29,5.0
+WO-00419,2025-12-25,Distribution Centre B,Loading Dock Door,Design & Installation,"Drain not installed to spec, water pooled in motor housing.",9606.79,30.5
+WO-00420,2026-02-23,Distribution Centre B,Loading Dock Door,Normal Wear,"Conveyor belt worn through, replaced as scheduled.",524.23,3.8
+WO-00421,2024-12-10,Distribution Centre B,ASRS Crane,Normal Wear,"Drive chain showing significant wear, lubricated and replaced.",1344.32,3.3
+WO-00422,2025-10-14,Distribution Centre B,Sortation System,Design & Installation,"Cable routing caused chafing against frame, short circuit.",2173.77,17.2
+WO-00423,2025-09-17,Distribution Centre A,Loading Dock Door,Operational Damage,Overloaded pallet caused conveyor jam and belt damage.,4595.81,8.9
+WO-00424,2025-03-09,Distribution Centre A,Conveyor Belt,Supplier-Caused Failure,"Supplied component failed within warranty period, no serial captured.",2563.56,16.6
+WO-00425,2025-02-02,Distribution Centre B,Conveyor Belt,Design & Installation,"Undersized motor for application, ran hot and failed.",8562.83,21.3
+WO-00426,2025-06-14,Distribution Centre B,Forklift,Operational Damage,"Incorrect product loaded into ASRS, collision with crane.",1960.08,3.2
+WO-00427,2025-04-08,Distribution Centre B,Pallet Wrapper,Maintenance Failure,"Preventive maintenance overdue, resulted in gear failure.",1324.12,4.6
+WO-00428,2025-11-08,Distribution Centre B,Conveyor Belt,Operational Damage,"Load dropped onto roller conveyor, multiple rollers cracked.",3903.16,5.0
+WO-00429,2025-03-09,Distribution Centre A,Loading Dock Door,Supplier-Caused Failure,"Motor shaft damaged, not letting trays convey. Motor replaced.",3951.11,8.5
+WO-00430,2025-10-11,Distribution Centre A,Pallet Wrapper,Supplier-Caused Failure,"Supplied component failed within warranty period, no serial captured.",1045.62,5.1
+WO-00431,2025-10-02,Distribution Centre B,Refrigeration Unit,Normal Wear,"Belt tension lost due to stretch over time, adjusted and replaced.",1044.1,5.3
+WO-00432,2025-01-29,Distribution Centre A,Refrigeration Unit,Operational Damage,Overloaded pallet caused conveyor jam and belt damage.,5409.03,5.1
+WO-00433,2025-03-09,Distribution Centre A,Pallet Wrapper,Supplier-Caused Failure,"Motor shaft damaged, not letting trays convey. Motor replaced.",1554.91,13.7
+WO-00434,2025-10-11,Distribution Centre A,ASRS Crane,Supplier-Caused Failure,"Replacement motor seized after 3 weeks, same part number.",7760.81,13.1
+WO-00435,2025-10-11,Distribution Centre A,Refrigeration Unit,Supplier-Caused Failure,"Motor overheating, trays struggling to move. Drive motor replaced.",5135.17,6.1
+WO-00436,2025-10-11,Distribution Centre B,Refrigeration Unit,Supplier-Caused Failure,"Motor shaft damaged, not letting trays convey. Motor replaced.",3549.25,22.2
+WO-00437,2025-02-28,Distribution Centre A,Refrigeration Unit,Maintenance Failure,"Preventive maintenance overdue, resulted in gear failure.",1348.67,9.0
+WO-00438,2026-02-21,Distribution Centre B,Pallet Wrapper,Normal Wear,"Conveyor belt worn through, replaced as scheduled.",262.24,4.5
+WO-00439,2025-03-09,Distribution Centre B,ASRS Crane,Supplier-Caused Failure,"Motor overheating, trays struggling to move. Drive motor replaced.",3346.82,21.6
+WO-00440,2025-10-11,Distribution Centre B,Pallet Wrapper,Supplier-Caused Failure,"Supplied component failed within warranty period, no serial captured.",5131.65,19.8
+WO-00441,2025-08-09,Distribution Centre B,Loading Dock Door,Design & Installation,"Poor weld quality on installation, joint failed under vibration.",9915.97,25.6
+WO-00442,2025-06-08,Distribution Centre B,Sortation System,Operational Damage,"Incorrect product loaded into ASRS, collision with crane.",4546.35,10.9
+WO-00443,2025-02-19,Distribution Centre A,Pallet Wrapper,Maintenance Failure,"Oil level not checked, pump ran dry and failed.",3241.81,11.4
+WO-00444,2025-04-15,Distribution Centre A,Refrigeration Unit,Design & Installation,"Cable routing caused chafing against frame, short circuit.",9655.9,29.6
+WO-00445,2025-03-09,Distribution Centre B,Loading Dock Door,Supplier-Caused Failure,"Supplier part did not meet spec, caused premature failure.",6236.03,16.7
+WO-00446,2025-10-17,Distribution Centre B,Forklift,Normal Wear,"Roller bearing worn beyond tolerance, replaced unit.",875.39,5.3
+WO-00447,2025-10-11,Distribution Centre B,Forklift,Supplier-Caused Failure,"Replacement motor seized after 3 weeks, same part number.",6907.18,13.9
+WO-00448,2025-04-24,Distribution Centre A,Pallet Wrapper,Maintenance Failure,"Oil level not checked, pump ran dry and failed.",2089.36,4.0
+WO-00449,2025-05-11,Distribution Centre B,Sortation System,Design & Installation,"Drain not installed to spec, water pooled in motor housing.",3030.91,24.3
+WO-00450,2025-03-09,Distribution Centre B,Sortation System,Supplier-Caused Failure,"Motor overheating, trays struggling to move. Drive motor replaced.",4934.05,10.6
+WO-00451,2025-02-10,Distribution Centre B,Forklift,Design & Installation,"Cable routing caused chafing against frame, short circuit.",9945.22,9.2
+WO-00452,2025-12-25,Distribution Centre A,Refrigeration Unit,Normal Wear,"Conveyor belt worn through, replaced as scheduled.",1040.33,4.8
+WO-00453,2026-03-07,Distribution Centre A,ASRS Crane,Operational Damage,"Load dropped onto roller conveyor, multiple rollers cracked.",3545.44,12.3
+WO-00454,2025-10-14,Distribution Centre B,Forklift,Design & Installation,"Poor weld quality on installation, joint failed under vibration.",7739.68,30.0
+WO-00455,2025-12-21,Distribution Centre A,Forklift,Normal Wear,"Belt tension lost due to stretch over time, adjusted and replaced.",1277.9,3.0
+WO-00456,2024-12-17,Distribution Centre A,Forklift,Design & Installation,"Cable routing caused chafing against frame, short circuit.",3515.24,26.0
+WO-00457,2025-12-09,Distribution Centre B,Conveyor Belt,Maintenance Failure,"Lubrication missed on last PM cycle, bearing seized.",2645.39,6.0
+WO-00458,2025-04-24,Distribution Centre A,Loading Dock Door,Operational Damage,"Load dropped onto roller conveyor, multiple rollers cracked.",3794.34,15.6
+WO-00459,2024-10-16,Distribution Centre B,Pallet Wrapper,Maintenance Failure,"Loose bolt not caught during inspection, caused misalignment.",1669.9,3.5
+WO-00460,2025-06-07,Distribution Centre B,Pallet Wrapper,Normal Wear,"Drive chain showing significant wear, lubricated and replaced.",1040.32,4.1
+WO-00461,2025-12-10,Distribution Centre A,Pallet Wrapper,Maintenance Failure,"Preventive maintenance overdue, resulted in gear failure.",3720.17,7.2
+WO-00462,2025-03-09,Distribution Centre B,Conveyor Belt,Supplier-Caused Failure,"Supplier part did not meet spec, caused premature failure.",3388.17,14.7
+WO-00463,2026-01-29,Distribution Centre A,Conveyor Belt,Operational Damage,Overloaded pallet caused conveyor jam and belt damage.,2213.87,4.9
+WO-00464,2025-03-07,Distribution Centre B,Loading Dock Door,Operational Damage,Overloaded pallet caused conveyor jam and belt damage.,4712.42,9.0
+WO-00465,2025-12-24,Distribution Centre B,Loading Dock Door,Operational Damage,"Incorrect product loaded into ASRS, collision with crane.",4125.61,6.9
+WO-00466,2026-03-18,Distribution Centre B,Pallet Wrapper,Normal Wear,"Roller bearing worn beyond tolerance, replaced unit.",1263.02,5.9
+WO-00467,2025-03-02,Distribution Centre B,Forklift,Maintenance Failure,"Filter not replaced on schedule, motor overheated.",1251.73,8.0
+WO-00468,2025-01-23,Distribution Centre B,ASRS Crane,Maintenance Failure,"Preventive maintenance overdue, resulted in gear failure.",906.78,4.7
+WO-00469,2025-10-11,Distribution Centre B,Sortation System,Supplier-Caused Failure,"Supplied component failed within warranty period, no serial captured.",2848.48,17.7
+WO-00470,2025-04-11,Distribution Centre B,Loading Dock Door,Maintenance Failure,"Preventive maintenance overdue, resulted in gear failure.",684.91,5.9
+WO-00471,2025-06-14,Distribution Centre B,Refrigeration Unit,Normal Wear,"Drive chain showing significant wear, lubricated and replaced.",1173.42,1.5
+WO-00472,2026-02-18,Distribution Centre B,Pallet Wrapper,Design & Installation,"Drain not installed to spec, water pooled in motor housing.",6488.02,18.9
+WO-00473,2026-01-31,Distribution Centre B,ASRS Crane,Operational Damage,"Incorrect product loaded into ASRS, collision with crane.",2719.68,12.0
+WO-00474,2024-12-17,Distribution Centre B,Forklift,Design & Installation,"Poor weld quality on installation, joint failed under vibration.",8130.84,28.3
+WO-00475,2026-02-03,Distribution Centre B,Loading Dock Door,Design & Installation,"Drain not installed to spec, water pooled in motor housing.",8652.44,8.9
+WO-00476,2026-02-14,Distribution Centre A,Forklift,Operational Damage,Overloaded pallet caused conveyor jam and belt damage.,885.5,12.3
+WO-00477,2024-11-30,Distribution Centre A,ASRS Crane,Operational Damage,"Incorrect product loaded into ASRS, collision with crane.",3352.14,15.5
+WO-00478,2025-03-05,Distribution Centre A,ASRS Crane,Operational Damage,"Load dropped onto roller conveyor, multiple rollers cracked.",2122.1,4.9
+WO-00479,2025-03-09,Distribution Centre B,Refrigeration Unit,Supplier-Caused Failure,"Supplied component failed within warranty period, no serial captured.",7552.27,4.1
+WO-00480,2025-08-19,Distribution Centre A,Conveyor Belt,Normal Wear,"Conveyor belt worn through, replaced as scheduled.",931.28,1.5
+WO-00481,2024-10-02,Distribution Centre A,Refrigeration Unit,Maintenance Failure,"Lubrication missed on last PM cycle, bearing seized.",3718.48,9.8
+WO-00482,2026-02-12,Distribution Centre A,Pallet Wrapper,Operational Damage,"Forklift collision with dock door, frame bent.",1086.62,4.4
+WO-00483,2025-05-24,Distribution Centre B,Loading Dock Door,Maintenance Failure,"Oil level not checked, pump ran dry and failed.",1736.6,9.2
+WO-00484,2024-12-06,Distribution Centre B,Forklift,Operational Damage,"Forklift collision with dock door, frame bent.",1668.63,8.7
+WO-00485,2025-08-02,Distribution Centre B,Forklift,Operational Damage,"Load dropped onto roller conveyor, multiple rollers cracked.",1804.71,13.1
+WO-00486,2025-10-11,Distribution Centre B,Refrigeration Unit,Supplier-Caused Failure,"Motor shaft damaged, not letting trays convey. Motor replaced.",2927.16,5.1
+WO-00487,2025-03-09,Distribution Centre B,ASRS Crane,Supplier-Caused Failure,"Supplied component failed within warranty period, no serial captured.",5873.32,5.7
+WO-00488,2025-03-09,Distribution Centre B,Refrigeration Unit,Supplier-Caused Failure,"Motor overheating, trays struggling to move. Drive motor replaced.",4977.34,11.9
+WO-00489,2025-09-13,Distribution Centre A,Loading Dock Door,Design & Installation,"Poor weld quality on installation, joint failed under vibration.",4615.54,17.6
+WO-00490,2025-06-04,Distribution Centre B,Refrigeration Unit,Normal Wear,"Drive chain showing significant wear, lubricated and replaced.",757.07,5.2
+WO-00491,2026-03-16,Distribution Centre B,Forklift,Maintenance Failure,"Oil level not checked, pump ran dry and failed.",1300.16,4.8
+WO-00492,2025-10-11,Distribution Centre A,ASRS Crane,Supplier-Caused Failure,"Replacement motor seized after 3 weeks, same part number.",2163.45,13.7
+WO-00493,2026-02-26,Distribution Centre A,Forklift,Operational Damage,"Load dropped onto roller conveyor, multiple rollers cracked.",4235.78,12.2
+WO-00494,2025-07-10,Distribution Centre A,Pallet Wrapper,Design & Installation,"Drain not installed to spec, water pooled in motor housing.",7581.12,13.3
+WO-00495,2025-10-11,Distribution Centre A,Pallet Wrapper,Supplier-Caused Failure,"Supplied component failed within warranty period, no serial captured.",7928.57,20.7
+WO-00496,2025-03-09,Distribution Centre B,Conveyor Belt,Supplier-Caused Failure,"Supplied component failed within warranty period, no serial captured.",3059.22,20.8
+WO-00497,2024-10-27,Distribution Centre B,ASRS Crane,Operational Damage,"Forklift collision with dock door, frame bent.",5710.43,6.7
+WO-00498,2025-06-11,Distribution Centre A,Loading Dock Door,Maintenance Failure,"Loose bolt not caught during inspection, caused misalignment.",2459.74,2.9
+WO-00499,2026-01-25,Distribution Centre B,Pallet Wrapper,Maintenance Failure,"Lubrication missed on last PM cycle, bearing seized.",1333.96,6.2
+WO-00500,2025-06-11,Distribution Centre B,Loading Dock Door,Maintenance Failure,"Filter not replaced on schedule, motor overheated.",1456.07,2.3
